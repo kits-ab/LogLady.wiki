@@ -1,0 +1,1 @@
+![](https://github.com/kits-ab/LogLady/blob/develop/docs/CI.png)
